@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIESG Inc. | AI × Strategic Foresight × Cognitive Security</title>
+    <meta name="description" content="AIESGは認知セキュリティ（Cognitive Security）×Strategic Foresight×AIで、日本の認知的自律性を守るスタートアップです。偽情報対策、認知脅威検出、戦略的先見力の研究と実装。">
+    <meta name="keywords" content="認知セキュリティ, コグニティブセキュリティ, Cognitive Security, 認知戦, 偽情報対策, Strategic Foresight, DISARM, AI, AIESG">
+
+    <!-- OGP -->
+    <meta property="og:title" content="AIESG Inc. | AI × Strategic Foresight × Cognitive Security">
+    <meta property="og:description" content="AIESGは認知セキュリティ×Strategic Foresight×AIで、日本の認知的自律性を守るスタートアップです。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aiesg-inc.github.io/aiesg-website/">
+    <meta property="og:image" content="ogp.png">
+    <meta property="og:locale" content="ja_JP">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AIESG Inc. | AI × Strategic Foresight × Cognitive Security">
+    <meta name="twitter:description" content="AIESGは認知セキュリティ×Strategic Foresight×AIで、日本の認知的自律性を守るスタートアップです。">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">AIESG</a>
+            <button class="nav-toggle" id="navToggle" aria-label="メニュー">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#problem">課題</a></li>
+                <li><a href="#solution">技術</a></li>
+                <li><a href="#foresight">アプローチ</a></li>
+                <li><a href="#team">チーム</a></li>
+                <li><a href="#track-record">実績</a></li>
+                <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section A: Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">AIESG Inc.</h1>
+            <p class="hero-tagline">未来は予測できない。しかし、準備はできる。</p>
+            <p class="hero-sub">AI &times; Strategic Foresight &times; Cognitive Security</p>
+            <p class="hero-desc">認知脅威から日本の意思決定を守る</p>
+            <a href="#contact" class="btn btn-primary">お問い合わせ</a>
+        </div>
+    </section>
+
+    <!-- Section B: Problem -->
+    <section class="section" id="problem">
+        <div class="container">
+            <h2 class="section-title">なぜ今、認知セキュリティが必要なのか</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">25万投稿</div>
+                    <div class="stat-desc">能登半島地震で48時間に拡散した偽情報の数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">ゼロ</div>
+                    <div class="stat-desc">日本の認知セキュリティ専業企業の数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5-10年</div>
+                    <div class="stat-desc">日本の対策が世界から遅れている年数</div>
+                </div>
+            </div>
+            <p class="section-note">偽情報・認知攻撃の標的は、もはやコンピュータではなく「人間の脳」。<br>日本はすでに攻撃を受けているが、対策は「やっと生まれたばかり」<span class="source">(Sasakawa USA, 2025)</span>。</p>
+        </div>
+    </section>
+
+    <!-- Section C: Solution -->
+    <section class="section section-dark" id="solution">
+        <div class="container">
+            <h2 class="section-title">3つの技術で、認知脅威に先手を打つ</h2>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" stroke="#00b4d8" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="8" stroke="#00b4d8" stroke-width="2"/>
+                            <line x1="24" y1="4" x2="24" y2="12" stroke="#00b4d8" stroke-width="2"/>
+                            <line x1="24" y1="36" x2="24" y2="44" stroke="#00b4d8" stroke-width="2"/>
+                            <line x1="4" y1="24" x2="12" y2="24" stroke="#00b4d8" stroke-width="2"/>
+                            <line x1="36" y1="24" x2="44" y2="24" stroke="#00b4d8" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>AI認知脅威検出エンジン</h3>
+                    <p>日本語NLP &times; DISARMフレームワーク。SNS上の偽情報を自動検出し、攻撃者の手口をTactics/Techniques/Proceduresで構造的に分析。バイナリ（真/偽）判定ではなく、「誰が・どの手法で・何を狙っているか」を特定。</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 36L16 20L24 28L32 12L40 24" stroke="#00b4d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="16" cy="20" r="3" fill="#00b4d8"/>
+                            <circle cx="24" cy="28" r="3" fill="#00b4d8"/>
+                            <circle cx="32" cy="12" r="3" fill="#00b4d8"/>
+                            <circle cx="40" cy="24" r="3" fill="#00b4d8"/>
+                        </svg>
+                    </div>
+                    <h3>認知影響シミュレーション</h3>
+                    <p>エージェントベースモデリング（ABM）で、認知脅威が日本のSNS環境（X, Yahoo!ニュース, LINE）でどう拡散するかを予測。事後検知ではなく、事前予測を実現。</p>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 6L6 18V30L24 42L42 30V18L24 6Z" stroke="#00b4d8" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M24 18L14 24V30L24 36L34 30V24L24 18Z" stroke="#00b4d8" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>対処戦略最適化プラットフォーム</h3>
+                    <p>DISARM Blue Frameworkに基づく自動対処戦略レコメンデーション。検出→予測→対処のForesight Loopを統合。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section D: Strategic Foresight -->
+    <section class="section" id="foresight">
+        <div class="container">
+            <h2 class="section-title">Strategic Foresight &times; AI &times; Cognitive Security</h2>
+            <div class="foresight-content">
+                <div class="foresight-text">
+                    <p class="foresight-lead">Strategic Foresight（戦略的先見力）とは、未来を「当てる」ことではなく、複数のシナリオに対して「準備する」ための方法論です。</p>
+                    <div class="foresight-stats">
+                        <div class="foresight-stat">
+                            <span class="foresight-stat-num">+33%</span>
+                            <span class="foresight-stat-label">フォーサイト実践企業の収益性向上<br><span class="source">(Rohrbeck &amp; Kum, 2018, 欧州70社7年縦断研究)</span></span>
+                        </div>
+                        <div class="foresight-stat">
+                            <span class="foresight-stat-num">~10%</span>
+                            <span class="foresight-stat-label">日本企業のフォーサイト実施率<br><span class="source">(グローバルは約90%)</span></span>
+                        </div>
+                    </div>
+                    <p>AIESGは、このStrategic Foresightの方法論をAIと認知セキュリティに統合。「すでに広がった偽情報を検知する」だけでなく、「どのような認知脅威が将来発生しうるか」を予見する——<strong>Foresight Loop</strong>を実現します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section E: CEO / Team -->
+    <section class="section section-dark" id="team">
+        <div class="container">
+            <h2 class="section-title">CEO / Founder</h2>
+            <div class="ceo-card">
+                <div class="ceo-info">
+                    <h3 class="ceo-name">関 大吉<span class="ceo-name-en">Seki Daikichi</span></h3>
+                    <p class="ceo-title">慶應義塾大学大学院メディアデザイン研究科 特任講師<br>京都大学 博士（情報学）</p>
+                    <ul class="ceo-career">
+                        <li>Cambridge CSER（存在リスク研究センター）Research Affiliate</li>
+                        <li>JSPS DC1 特別研究員（太陽フレア防災研究）</li>
+                        <li>Accenture Japan AIセンター</li>
+                        <li>NASA Goddard Space Flight Center Science Collaborator</li>
+                        <li>論文: Nature Astronomy (2022) 他、査読付き論文18本</li>
+                    </ul>
+                    <blockquote class="ceo-quote">「大学院で未来を研究し、スタートアップで未来を実装する。日本の認知的自律性を守るシステムを、研究と事業の両面から構築します。」</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section F: Track Record -->
+    <section class="section" id="track-record">
+        <div class="container">
+            <h2 class="section-title">実績・進行中プロジェクト</h2>
+            <div class="track-grid">
+                <div class="track-card">
+                    <div class="track-icon-label">研究助成</div>
+                    <h3>防衛装備庁 安全保障技術研究推進制度（R8）応募</h3>
+                    <p>テーマ5「認知セキュリティ」— 日本語認知脅威インテリジェンスシステムの基礎研究</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon-label">研究助成</div>
+                    <h3>JST さきがけ「共生AI基盤」応募</h3>
+                    <p>AI多様化社会における認知操作リスクの予防的検出と人間の認知的自律性保護基盤</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon-label">メディア</div>
+                    <h3>メディア掲載</h3>
+                    <p>NewsPicks「Launch Pitch」掲載 / Wantedly企業ページ</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon-label">学術</div>
+                    <h3>学術基盤</h3>
+                    <p>慶應義塾大学KMD（研究拠点）<br><a href="https://scholar.google.co.jp/citations?user=VoYsAFkAAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section G: Contact -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <p class="contact-desc">認知セキュリティ・Strategic Foresightに関するご相談、<br class="sp-hide">共同研究のご提案、取材・講演のご依頼をお受けしています。</p>
+            <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">お名前 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="organization">ご所属組織 <span class="required">*</span></label>
+                        <input type="text" id="organization" name="organization" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="interest">ご関心領域</label>
+                    <select id="interest" name="interest">
+                        <option value="">選択してください</option>
+                        <option value="cognitive-security">認知セキュリティ</option>
+                        <option value="strategic-foresight">Strategic Foresight</option>
+                        <option value="esg-risk">ESGリスク分析</option>
+                        <option value="joint-research">共同研究</option>
+                        <option value="media">取材・講演</option>
+                        <option value="other">その他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">メッセージ</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">送信</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">AIESG</span>
+                    <p>AI &times; Strategic Foresight &times; Cognitive Security</p>
+                </div>
+                <div class="footer-info">
+                    <p>AIESG株式会社（AIESG Inc.）</p>
+                    <p>所在地: 東京都</p>
+                    <p>設立: 2023年1月</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023-2026 AIESG Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
